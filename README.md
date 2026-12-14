@@ -49,14 +49,16 @@ Enter your move (w, a, s, d, e, q):
 
 ## Running the game
 
-Requires a Java JDK. From the project root:
+Requires a Java JDK. From the project root (works on Windows, macOS and Linux):
 
 ```bash
-javac -d out $(find src -name "*.java" -not -path "*/tests/*")
+javac -d out -sourcepath src src/main/Main.java
 java -cp out main.Main src/levels_dir
 ```
 
-The argument is the folder that holds the level files. The unit tests use JUnit 5 and live under `src/tests`; the easiest way to run them is from IntelliJ IDEA.
+The argument is the folder that holds the level files. To run from IntelliJ IDEA instead, open the project, run `src/main/Main.java` and set `src/levels_dir` as the program argument.
+
+The unit tests use JUnit 5 and live under `src/tests`; the easiest way to run them is from IntelliJ IDEA.
 
 ## Design
 
